@@ -25,12 +25,12 @@ npm install
 ```env
 PORT=3000
 
-FIREBASE_API_KEY=AIzaSyBl22qY0v8yI21yYroW9u3Xm0kHZ7-U7MQ
+FIREBASE_API_KEY=**************************
 FIREBASE_AUTH_DOMAIN=talentotech-nodejs-final.firebaseapp.com
 FIREBASE_PROJECT_ID=talentotech-nodejs-final
 FIREBASE_STORAGE_BUCKET=talentotech-nodejs-final.firebasestorage.app
 FIREBASE_MESSAGING_SENDER_ID=438457069967
-FIREBASE_APP_ID=1:438457069967:web:689878ce764cb71fb61bfa
+FIREBASE_APP_ID=1:****************************
 
 JWT_SECRET=talentotech_nodejs_final_secret_2026
 JWT_EXPIRES_IN=1h
@@ -70,7 +70,7 @@ Body:
 
 ```json
 {
-  "email": "admin@techlab.com",
+  "email": "admin@asolodujin.com",
   "password": "123456"
 }
 ```
@@ -143,7 +143,7 @@ proyecto-final-node-api/
         └── token-generator.js
 ```
 
-## Prueba rápida en Postman
+## Prueba rápida en Postman o Thunder Client
 
 1. Ejecutar `npm run start`.
 2. Enviar `POST http://localhost:3000/auth/login` con email y password.
