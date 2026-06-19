@@ -1,6 +1,6 @@
 # Proyecto Final - API REST de Productos - Talento tech - Solodujin Alejandro
 
-API REST desarrollada con Node.js, Express, Firebase Firestore y JWT.
+API REST desarrollada con Node.js, Express, Firebase Firestore y JWT. Entrega final del curso Node Js de Talentotech.
 
 ## Funcionalidades
 
