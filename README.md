@@ -20,19 +20,22 @@ npm install
 
 ## Configuración
 
-Crear/completar el archivo `.env` con los datos del proyecto Firebase:
+
 
 ```env
 PORT=3000
-FIREBASE_API_KEY=tu_api_key
-FIREBASE_AUTH_DOMAIN=tu_project_id.firebaseapp.com
-FIREBASE_PROJECT_ID=tu_project_id
-FIREBASE_STORAGE_BUCKET=tu_project_id.appspot.com
-FIREBASE_MESSAGING_SENDER_ID=tu_messaging_sender_id
-FIREBASE_APP_ID=tu_app_id
-JWT_SECRET_KEY=api_rest_project_secret_token_key
+
+FIREBASE_API_KEY=AIzaSyBl22qY0v8yI21yYroW9u3Xm0kHZ7-U7MQ
+FIREBASE_AUTH_DOMAIN=talentotech-nodejs-final.firebaseapp.com
+FIREBASE_PROJECT_ID=talentotech-nodejs-final
+FIREBASE_STORAGE_BUCKET=talentotech-nodejs-final.firebasestorage.app
+FIREBASE_MESSAGING_SENDER_ID=438457069967
+FIREBASE_APP_ID=1:438457069967:web:689878ce764cb71fb61bfa
+
+JWT_SECRET=talentotech_nodejs_final_secret_2026
 JWT_EXPIRES_IN=1h
-AUTH_EMAIL=admin@techlab.com
+
+AUTH_EMAIL=admin@asolodujin.com
 AUTH_PASSWORD=123456
 ```
 
@@ -44,7 +47,7 @@ npm run start
 
 ## Colección Firestore
 
-Crear una colección llamada `products` con documentos de ejemplo con esta estructura:
+Se creo la coleccion products:
 
 ```json
 {
