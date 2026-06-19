@@ -1,0 +1,28 @@
+{
+  "name": "proyecto-final-node-api",
+  "version": "1.0.0",
+  "description": "API REST de productos con Node.js, Express, Firestore y JWT - Proyecto Final TechLab",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "firebase",
+    "firestore",
+    "jwt",
+    "api-rest"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase": "^11.2.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
