@@ -1,4 +1,4 @@
-# Proyecto Final - API REST de Productos
+# Proyecto Final - API REST de Productos - Talento tech - Solodujin Alejandro
 
 API REST desarrollada con Node.js, Express, Firebase Firestore y JWT.
 
