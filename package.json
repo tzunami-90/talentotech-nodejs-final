@@ -1,7 +1,7 @@
 {
   "name": "proyecto-final-node-api",
   "version": "1.0.0",
-  "description": "API REST de productos con Node.js, Express, Firestore y JWT - Proyecto Final TechLab",
+  "description": "API REST de productos - Proyecto Final TechLab Node js",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -15,8 +15,8 @@
     "jwt",
     "api-rest"
   ],
-  "author": "",
-  "license": "ISC",
+  "author": "ALejandro Solodujin",
+  "license": "MIT",
   "dependencies": {
     "body-parser": "^1.20.3",
     "cors": "^2.8.5",
