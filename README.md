@@ -1,6 +1,7 @@
 # Proyecto Final - API REST de Productos - Talento tech - Solodujin Alejandro
 
-API REST desarrollada con Node.js, Express, Firebase Firestore y JWT. Entrega final del curso Node Js de Talentotech.
+API REST de productos desarrollada con Node.js, Express, Firebase Firestore y JWT.
+Realizado por Alejandro Solodujin.
 
 ## Funcionalidades
 
@@ -19,8 +20,6 @@ npm install
 ```
 
 ## Configuración
-
-
 
 ```env
 PORT=3000
@@ -47,7 +46,7 @@ npm run start
 
 ## Colección Firestore
 
-Se creo la coleccion products:
+Se creó coleccion en Firebase con la siguiente estructura:
 
 ```json
 {
